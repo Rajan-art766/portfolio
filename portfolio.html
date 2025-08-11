@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Technology Diploma Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #dc5426;
+            --secondary-color: #8338ec;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+            --white: #ffffff;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-bg);
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin: 2rem 0 1rem;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--white);
+            margin-bottom: 1rem;
+        }
+        
+        .section {
+            background-color: var(--white);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .education-item, .project-item, .experience-item {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .education-item:last-child, 
+        .project-item:last-child,
+        .experience-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .date {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+        
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        
+        .skill {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .contact-icon {
+            width: 24px;
+            height: 24px;
+        }
+        .tech-block{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem 2rem;
+            align-items: start;
+        }
+        .tech-list{
+            margin:0;
+            padding:0;
+            list-style: decimal;
+            padding-left: 1.30;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.98rem;
+            color: #000;
+        }
+        .tech-list li{
+            margin: 0.15rem;
+            line-height: 1.4;
+        }
+        .tech-list{
+            list-style-position: outside;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem 0;
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="Rajan.png" alt="Portrait of a young computer technology graduate with professional attire" class="profile-img">
+            <h1>Rajan Dilip Yalis</h1>
+            <p>Completing Diploma in Computer Technology</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section class="section">
+            <h2>About Me</h2>
+            <p>I’m a curious and tech-driven learner with a strong passion for Artificial Intelligence, Data Science, and Cybersecurity. With a solid foundation in computer engineering principles, I focus on building solutions that are both accurate and impactful.</p>
+            <p>Currently advancing my expertise through Direct Second Year Engineering studies, I enjoy tackling challenges that blend problem-solving, creativity, and precision. My journey spans from programming in Python to exploring Kali Linux for cybersecurity, always driven by the belief that technology should be both innovative and reliable.</p>
+            <p>When I’m not coding or experimenting with new tools, you’ll find me exploring emerging tech trends, refining my skills, and turning ideas into practical projects.</p>
+        </section>
+        
+        <section class="section">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>Diploma in Computer Technology</h3>
+                <p class="date">2022 - 2025</p>
+                <p>Shree Kapildhara Polytechnic,Waki / MSBTE</p>
+                <p>Igatpuri,Nashik,India</p>
+                <p>Relevant coursework:
+                    <li>Programming Fundamentals</li>                                       
+                    <li>Appaction Development</li>  
+                    <li>Database Systems</li>                    
+                    <li>Computer Networks</li>                     
+                    <li>Web Development</li>                     
+                    <li>Operating Systems</li>           
+                </p>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>Projects</h2>
+            <div class="project-item">
+                <h3>Mood Monter</h3>
+                <p class="date">2024-2025</p>
+                <p>"Mood Mentor" — an AI-driven adaptive study platform that uses emotion recognition, NLP, and machine learning to personalize learning materials in real time based on a student’s mood, engagement, and performance, aiming to improve both academic results and mental well-being.</p>
+                <h4> Technologies used:</h4> 
+                   <div class="tech-block" role="list"> 
+                        <!-- <li class="tech-list"> -->
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li> 
+                        <li>SQLite</li>
+                        <li>Node.js</li>
+                        <li>Django</li>
+                        <li>OpenCV</li>
+                        <li>TensorFlow</li>
+                        <li>Keras</li>
+                        <li>Matplotlib</li>
+                        </li>
+                    </div>                
+            </div>
+            <!-- <div class="project-item">
+                <h3>Network Security Analysis Tool</h3>
+                <p class="date">Month Year</p>
+                <p>Created a Python-based tool to analyze network traffic and detect potential security threats. Features included packet sniffing, vulnerability scanning, and reporting.</p>
+            </div>
+            <div class="project-item">
+                <h3>Database Management System</h3>
+                <p class="date">Month Year</p>
+                <p>Designed and implemented a relational database system for a library management application with SQL queries and stored procedures.</p>
+            </div> -->
+        </section>
+        
+        <section class="section">
+            <h2>Technical Skills</h2>
+            <div class="skills-container">
+                <span class="skill">HTML & CSS</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">Python</span>
+                <span class="skill">Java</span>
+                <span class="skill">SQL</span>
+                <span class="skill">Node.js</span>
+                <span class="skill">Linux Administration</span>
+                <span class="skill">Networking</span>
+                <span class="skill">Git</span>
+                <span class="skill">Security Fundamentals</span>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a3b81a0f-b5ee-49de-92c8-67b825009def.png" alt="Envelope icon representing email contact" class="contact-icon">
+                    <span>rajyalis0706@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8194b26c-95a4-4d1f-a0f4-f71fa5ec24f5.png" alt="Phone icon representing phone contact" class="contact-icon">
+                    <span>+91 8956593329</span>
+                </div>
+                <div class="contact-item">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/31756a7f-7261-428c-8cbd-0710054a665b.png" alt="LinkedIn logo representing LinkedIn profile" class="contact-icon">
+                    <span>https://www.linkedin.com/in/rajan-yalis-a532752a2</span>
+                </div>
+                <div class="contact-item">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a079360a-0953-4cae-92ac-7fe83fd8a59d.png" alt="GitHub logo representing GitHub profile" class="contact-icon">
+                    <span>github.com/Rajan-art766</span>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>© 2025 Rajan Yalis. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple smooth scrolling for navigation (if added later)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
